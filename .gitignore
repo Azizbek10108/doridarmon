@@ -1,0 +1,8 @@
+node_modules/ 
+.next/ 
+target/ 
+.env 
+.env.local 
+application.yml 
+doridarmon/src/main/resources/application.yml 
+doridarmon/src/main/resources/application.yml 
